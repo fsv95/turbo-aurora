@@ -2,12 +2,13 @@
 
 Corrida arcade pseudo-3D em Godot 4.7.2, inspirada em Top Gear e Horizon Chase. Um jogo de Fabrício — FSV Studio.
 
-**Versão atual: 0.13.0-beta** (Android e Windows)
+**Versão atual: 0.13.1-beta** (Android e Windows)
 
 - 6 carros jogáveis, cada um com piloto e estilo próprio (Vivi, Rex, Nina, Beto, Sol e Rafa), e 5 rivais por corrida
 - **IA de verdade:** os rivais trocam de faixa, ultrapassam por dentro e por fora, defendem a posição, evitam colisões, usam vácuo e turbo e às vezes espalham na curva
 - **Multiplayer local por Wi-Fi:** um aparelho cria a sala, o outro entra pela busca na rede ou pelo IP — 2 jogadores + 4 carros da IA
-- **Cores extras na garagem:** Super Ciano/Preto, Muscle Roxo/Dourado, Hatch Verde e Picape Azul, salvas por modelo
+- **Carros no estilo novo:** contorno marcado, sombreamento em camadas, brilho de verniz e aro prateado aparecendo nas curvas
+- **5 cores por carro na garagem:** Super Ciano/Preto/Lima/Branco, Muscle Roxo/Dourado/Azul/Preto, Hatch Verde/Vermelho/Amarelo/Roxo e Picape Azul/Vermelha/Preta/Amarela, salvas por modelo
 - 6 pistas — Litoral, Deserto, Neve, Cidade Neon, Selva e Vulcão — com 5 voltas por corrida
 - Corrida Rápida, Campeonato (as 6 pistas em sequência, Vulcão é a final, com pontos e troféu) e Contra-Relógio contra o fantasma da sua melhor volta
 - 4 climas: Dia, Entardecer, Noite (faróis, lua, estrelas e aurora boreal) e Tempestade, com clima dinâmico e pista molhada
