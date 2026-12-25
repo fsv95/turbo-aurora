@@ -2,19 +2,19 @@
 
 Corrida arcade pseudo-3D em Godot 4.7.2, inspirada em Top Gear e Horizon Chase. Um jogo de Fabrício — FSV Studio.
 
-**Versão atual: 0.13.1-beta** (Android e Windows)
+**Versão atual: 0.13.4-beta** (Android e Windows)
 
-- 6 carros jogáveis, cada um com piloto e estilo próprio (Vivi, Rex, Nina, Beto, Sol e Rafa), e 5 rivais por corrida
+- **6 modelos distintos**, cada um com piloto e estilo próprio: Super Magenta (Vivi), Muscle Laranja (Rex), Hatch Azul (Nina), Picape Verde (Beto), **Roadster Amarelo conversível (Sol)** e **GT Vermelho protótipo (Rafa)** — e 5 rivais por corrida
 - **IA de verdade:** os rivais trocam de faixa, ultrapassam por dentro e por fora, defendem a posição, evitam colisões, usam vácuo e turbo e às vezes espalham na curva
 - **Multiplayer local por Wi-Fi:** um aparelho cria a sala, o outro entra pela busca na rede ou pelo IP — 2 jogadores + 4 carros da IA
 - **Carros no estilo novo:** contorno marcado, sombreamento em camadas, brilho de verniz e aro prateado aparecendo nas curvas
-- **5 cores por carro na garagem:** Super Ciano/Preto/Lima/Branco, Muscle Roxo/Dourado/Azul/Preto, Hatch Verde/Vermelho/Amarelo/Roxo e Picape Azul/Vermelha/Preta/Amarela, salvas por modelo
+- **Garagem junto da escolha do carro:** 5 cores por modelo em amostras de tinta na tela de preparo, aplicando e salvando na hora — Super Ciano/Preto/Lima/Branco, Muscle Roxo/Dourado/Azul/Preto, Hatch Verde/Vermelho/Amarelo/Roxo, Picape Azul/Vermelha/Preta/Amarela, Roadster Ciano/Preto/Lima/Branco e GT Roxo/Dourado/Azul/Preto
 - 6 pistas — Litoral, Deserto, Neve, Cidade Neon, Selva e Vulcão — com 5 voltas por corrida
 - Corrida Rápida, Campeonato (as 6 pistas em sequência, Vulcão é a final, com pontos e troféu) e Contra-Relógio contra o fantasma da sua melhor volta
-- 4 climas: Dia, Entardecer, Noite (faróis, lua, estrelas e aurora boreal) e Tempestade, com clima dinâmico e pista molhada
+- 4 climas com ícones neon próprios: Dia, Entardecer, Noite (faróis, lua, estrelas e aurora boreal) e Tempestade, com clima dinâmico e pista molhada
 - Turbo multi-touch até 343 km/h, drift (freio + direção enche o turbo), vácuo atrás do rival e recordes detalhados por pista
 - 2 jogadores em tela dividida no PC e no Android (touch nas duas metades), gamepad completo, teclas remapeáveis e atalhos P/M/R
-- Dificuldade ajustável, garagem com estatísticas, pódio com classificação completa e replay da chegada
+- Dificuldade ajustável, estatísticas no resumo da corrida, pódio com classificação completa e replay da chegada
 - Configurações salvas: música/motor/efeitos, vídeo do PC, vibração, inclinar o celular, tamanho dos botões/HUD, FPS e acessibilidade
 
 ## Baixar
